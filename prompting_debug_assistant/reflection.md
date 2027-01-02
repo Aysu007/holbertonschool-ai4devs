@@ -20,3 +20,9 @@ const month = date.getMonth() + 1;
 const month = date.getUTCMonth() + 1;
 const day = date.getUTCDate();
 const year = date.getUTCFullYear();
+```
+
+Writing explicit `assert` and `console.assert` checks also ensured the fixes actually passed expected inputs rather than merely looking correct.
+
+## Conclusion
+Overall, AI made the debugging workflow noticeably faster by eliminating repetitive scanning for typos, off-by-one bounds, and common API quirks. At the same time, it works best as a collaborative partner rather than an autopilot. Developers should let AI handle rapid diagnosis and boilerplate fixes, while retaining responsibility for edge-case design, timezone and environment assumptions, and automated verification.
